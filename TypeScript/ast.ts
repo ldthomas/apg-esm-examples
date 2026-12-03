@@ -9,7 +9,7 @@ import {
   ids,
   type AstCallback,
   type ParserCallback,
-} from "apg-esm";
+} from "@ldthomas/apg-esm";
 
 const description = `
 Demonstration of using the Abstract Syntax Tree (AST) for safe translation of the parser's
@@ -20,7 +20,7 @@ from AST callback functions is a safer option.
 
 This grammar is artifically designed to have rule name success on a failing branch,
 but this situation is quite common in real life grammars. 
-(For example, sabnf-grammar.txt in apg-esm, the grammar for the parser generator.)
+(For example, sabnf-grammar.txt in @ldthomas/apg-esm, the grammar for the parser generator.)
 `;
 
 const THIS_FILENAME = "examples/ast.js";

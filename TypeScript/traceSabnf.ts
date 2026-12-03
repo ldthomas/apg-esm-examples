@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Api, Parser, TraceSabnf } from "apg-esm";
+import { Api, Parser, TraceSabnf } from "@ldthomas/apg-esm";
 
 const description = `
 Demonstrate how to generate a trace of the parser through the SABNF grammar.

@@ -3,7 +3,7 @@
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
 import Grammar from "./float.js";
-import { Parser } from "apg-esm";
+import { Parser } from "@ldthomas/apg-esm";
 
 const description = `
 Simple demonstration of how to parse a string with a previously generated grammar object.

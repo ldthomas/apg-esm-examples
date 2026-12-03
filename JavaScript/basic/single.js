@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Api, Parser, utils, ids } from "apg-esm";
+import { Api, Parser, utils, ids } from "@ldthomas/apg-esm";
 const charsToString = utils.charsToString;
 
 const description = `

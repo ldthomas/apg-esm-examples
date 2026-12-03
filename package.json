@@ -1,13 +1,13 @@
 {
   "name": "apg-esm-examples",
-  "version": "1.0.1",
-  "description": "Examples of use of apg-esm.",
+  "version": "1.0.2",
+  "description": "Examples of use of @ldthomas/apg-esm.",
   "license": "MIT",
   "author": "Lowell D. Thomas",
   "type": "module",
   "scripts": {
     "test": "echo \"See regen.sh and runex.sh and the discussion of them in README.md\" && exit 1",
-    "generator": "node node_modules/apg-esm/dist/apg/generator.js",
+    "generator": "node node_modules/@ldthomas/apg-esm/dist/apg/generator.js",
     "build": "tsc"
   },
   "devDependencies": {
@@ -15,6 +15,6 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "apg-esm": "^1.1.4"
+    "@ldthomas/apg-esm": "^1.1.8"
   }
 }

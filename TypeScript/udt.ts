@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Parser, ids, type ParserCallback } from "apg-esm";
+import { Parser, ids, type ParserCallback } from "@ldthomas/apg-esm";
 import Grammar from "./float-udt.js";
 
 const description = `

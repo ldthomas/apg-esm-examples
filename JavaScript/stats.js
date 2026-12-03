@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Api, Parser, Stats } from "apg-esm";
+import { Api, Parser, Stats } from "@ldthomas/apg-esm";
 
 const description = `
 Demonstrate how to generate statistics of the parser's path through the parse tree.

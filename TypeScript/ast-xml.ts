@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Api, Parser, Ast, ids, utils, type AstCallback } from "apg-esm";
+import { Api, Parser, Ast, type AstCallback } from "@ldthomas/apg-esm";
 
 const description = `
 Demonstration of transforming the Abstract Syntax Tree (AST) 

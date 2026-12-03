@@ -1,43 +1,46 @@
-## Examples of Use of apg-esm
+# Examples of Using @ldthomas/apg-esm
 
-[`apg-esm`](https://github.com/ldthomas/apg-esm) is APG an ABNF Parser Generator.
-It has been written in strictly typed TypeScript.
-`apg-esm-examples` is a suite of examples demonstrating the use of `apg-esm`
-for both the JavaScript and the TypeScript developer.
+[`@ldthomas/apg-esm`](https://github.com/ldthomas/apg-esm) is an ABNF Parser Generator (APG) written in strictly typed TypeScript.
 
-### The Examples
+`apg-esm-examples` is a collection of examples demonstrating how to use `@ldthomas/apg-esm` to generate and use parsers. The examples are intended for both JavaScript and TypeScript developers.
 
-The examples have been chosen to give simple demonstrations of all aspects of using `apg-esm`.
-The Javacript examples are in the `JavaScript` directory. These are all mirrored in TypeScript form
-in the `TypeScript` directory.
+All examples have been updated to use the latest npm package, `@ldthomas/apg-esm`.
 
-- basic examples: a simple demonstration of the basics of generating a grammar object,
-  using it to create a parser object and finally parsing an input string
-  - fixed.js | fixed.ts: using a pre-generated Grammar class
-  - single.js | single.ts: generating an in-memory Grammar object from an `Api` object
-    with a single step
-  - separate.js | separate.ts: generating an in-memory Grammar object from an `Api` object
-    using the Api's separate steps
-- ast.js | ast.ts: demonstration of when parser translation fails and AST translation is needed;
-  demonstrates writing and using both Parser and Ast callback functions
-- lookAhead.js | lookAhead.ts: demonstration of using the look ahead operators & and !
-- stats.js | stats.ts: demonstrates the collection and display of node hit statistics
-- trace.js | trace.ts: tracing the parser through the parse tree during parsing is essential for debugging problems;
-  demonstrates tracing with look ahead operators
-- traceSabnf.js | traceSabnf.ts: `apg-esm` provides a novel, alternative method of tracing;
-  this example demonstrates tracing against the SABNF text rather than the operator parse tree
-- udt.js | udt.ts: demonstrates using UDT handwritten code snippets for recognizing
-  phrases that can be empty and phrases that cannot be empty
+## The Examples
 
-### Testing
+The examples provide simple, practical demonstrations of the major features and capabilities of `@ldthomas/apg-esm`.
 
-In lieu of unit testing, two scripts are provided to run and check the test results.
-`regen.sh` will regenerate a new Grammar class for each of the SABNF texts in the repository.
-`runex.sh` will run all of the examples.
-Inspection of the output of `runex.sh` should then not show any errors.
-The testing workflow would then be something like:
+JavaScript examples are located in the `JavaScript` directory. Each JavaScript example has a corresponding TypeScript version in the `TypeScript` directory.
 
-```
+### Basic Examples
+
+The basic examples demonstrate the fundamental steps involved in generating a grammar, creating a parser, and parsing an input string.
+
+- `fixed.js` / `fixed.ts` — Using a pre-generated Grammar class.
+- `single.js` / `single.ts` — Generating an in-memory Grammar object from an `Api` object using a single operation.
+- `separate.js` / `separate.ts` — Generating an in-memory Grammar object from an `Api` object using its separate operations.
+
+### Advanced Examples
+
+- `ast.js` / `ast.ts` — Demonstrates a situation where parser translation fails and AST translation is required. Includes examples of writing and using both Parser and AST callback functions.
+- `lookAhead.js` / `lookAhead.ts` — Demonstrates the look-ahead operators `&` (and) and `!` (not).
+- `stats.js` / `stats.ts` — Demonstrates the collection and display of parser node-hit statistics.
+- `trace.js` / `trace.ts` — Demonstrates parser tracing through the operator parse tree. Tracing is an important debugging tool, particularly when working with look-ahead operators.
+- `traceSabnf.js` / `traceSabnf.ts` — Demonstrates an alternative tracing method provided by `@ldthomas/apg-esm`, which traces parsing activity against the original SABNF grammar text rather than the operator parse tree.
+- `udt.js` / `udt.ts` — Demonstrates the use of User-Defined Terminals (UDTs): handwritten code snippets for recognizing phrases, including those that can match an empty phrase and those that cannot.
+
+## Testing
+
+Rather than relying on a conventional unit-test suite, two scripts are provided to regenerate the example grammars and run all of the examples.
+
+- `regen.sh` — Regenerates a Grammar class for each of the SABNF grammar files in the repository.
+- `runex.sh` — Runs all of the examples.
+
+After running the examples, inspect the output to verify that no errors have occurred.
+
+A typical test workflow is:
+
+```bash
 bash regen.sh
 npm run build
 rm /tmp/runex

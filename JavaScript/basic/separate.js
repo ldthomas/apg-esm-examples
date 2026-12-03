@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Api, Parser } from "apg-esm";
+import { Api, Parser } from "@ldthomas/apg-esm";
 
 const description = `
 Simple demonstration of how to generate an in-memory grammar object in separate steps,

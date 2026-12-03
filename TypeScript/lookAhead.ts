@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import { Parser } from "apg-esm";
+import { Parser } from "@ldthomas/apg-esm";
 import Grammar from "./lookAheadGrammar.js";
 
 const description = `
