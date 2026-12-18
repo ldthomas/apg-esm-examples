@@ -1,6 +1,6 @@
 {
   "name": "apg-esm-examples",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Examples of use of @ldthomas/apg-esm.",
   "license": "MIT",
   "author": "Lowell D. Thomas",
@@ -15,6 +15,6 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@ldthomas/apg-esm": "^1.1.8"
+    "@ldthomas/apg-esm": "^1.0.9"
   }
 }

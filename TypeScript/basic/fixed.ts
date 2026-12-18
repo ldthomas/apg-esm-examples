@@ -2,7 +2,7 @@
  *   copyright: Copyright (c) 2026 Lowell D. Thomas
  *     license: MIT (https://opensource.org/license/mit)
  *   ********************************************************************************* */
-import Grammar from "./float1.js";
+import Grammar from "./float.js";
 import { Parser } from "@ldthomas/apg-esm";
 
 const description = `
